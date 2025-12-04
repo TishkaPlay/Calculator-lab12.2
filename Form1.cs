@@ -127,7 +127,6 @@ namespace Calculator
                 textBox1.Text = textBox1.Text + text[i];
             }
         }
-
         private void buttonSign_Click(object sender, EventArgs e)
         {
             if (operations == true)
